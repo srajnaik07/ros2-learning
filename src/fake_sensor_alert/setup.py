@@ -24,6 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'sensor_publisher = fake_sensor_alert.sensor_publisher:main',
+            'alert_subscriber = fake_sensor_alert.alert_subscriber:main',
         ],
     },
 )
